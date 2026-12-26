@@ -1672,3 +1672,31 @@ grid-template-columns:1fr;
 
 
 
+/*==========================================
+       CUSTOM PDF GRID LAYOUTS
+===========================================*/
+
+/* Combinatorics: 4 cards per row */
+.combi-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+/* IOQM: 5 cards per row */
+.ioqm-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+/* Responsive layout */
+@media (max-width: 1000px) {
+    .combi-grid,
+    .ioqm-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .combi-grid,
+    .ioqm-grid {
+        grid-template-columns: 1fr;
+    }
+}
