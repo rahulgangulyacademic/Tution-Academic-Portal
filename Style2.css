@@ -1672,31 +1672,36 @@ grid-template-columns:1fr;
 
 
 
-/*==========================================
-       CUSTOM PDF GRID LAYOUTS
-===========================================*/
+/* ==========================================
+   CUSTOM PDF GRID - BATCH 2026
+========================================== */
 
-/* Combinatorics: 4 cards per row */
-.combi-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+.topic-card .pdf-grid.combi-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    width: 100%;
+    box-sizing: border-box;
 }
 
-/* IOQM: 5 cards per row */
-.ioqm-grid {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+.topic-card .pdf-grid.ioqm-grid {
+    display: grid !important;
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+    width: 100%;
+    box-sizing: border-box;
 }
 
-/* Responsive layout */
-@media (max-width: 1000px) {
-    .combi-grid,
-    .ioqm-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+/* Tablet */
+@media screen and (max-width: 1000px) {
+    .topic-card .pdf-grid.combi-grid,
+    .topic-card .pdf-grid.ioqm-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     }
 }
 
-@media (max-width: 550px) {
-    .combi-grid,
-    .ioqm-grid {
-        grid-template-columns: 1fr;
+/* Mobile */
+@media screen and (max-width: 550px) {
+    .topic-card .pdf-grid.combi-grid,
+    .topic-card .pdf-grid.ioqm-grid {
+        grid-template-columns: 1fr !important;
     }
 }
