@@ -1672,36 +1672,3 @@ grid-template-columns:1fr;
 
 
 
-/* ==========================================
-   CUSTOM PDF GRID - BATCH 2026
-========================================== */
-
-.topic-card .pdf-grid.combi-grid {
-    display: grid !important;
-    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
-    width: 100%;
-    box-sizing: border-box;
-}
-
-.topic-card .pdf-grid.ioqm-grid {
-    display: grid !important;
-    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
-    width: 100%;
-    box-sizing: border-box;
-}
-
-/* Tablet */
-@media screen and (max-width: 1000px) {
-    .topic-card .pdf-grid.combi-grid,
-    .topic-card .pdf-grid.ioqm-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    }
-}
-
-/* Mobile */
-@media screen and (max-width: 550px) {
-    .topic-card .pdf-grid.combi-grid,
-    .topic-card .pdf-grid.ioqm-grid {
-        grid-template-columns: 1fr !important;
-    }
-}
